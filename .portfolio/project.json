@@ -1,0 +1,12 @@
+{
+  "title": "peritus",
+  "year": "2026",
+  "order": 50,
+  "summary": "research agent that turns any topic into a vetted library: it searches eleven kinds of source, keeps only what holds up, and answers your questions with a checked citation behind every claim.",
+  "outcome": "every source kept or dropped, on the record",
+  "stack": ["python", "fastapi", "postgres", "pgvector", "rust", "claude api"],
+  "cover": {
+    "src": "cover.webp",
+    "alt": "peritus knowledge map: sources and concepts for an expert on the anglo-saxon settlement of britain"
+  }
+}
