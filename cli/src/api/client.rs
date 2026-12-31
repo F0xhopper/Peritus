@@ -73,7 +73,7 @@ impl ApiClient {
     }
 
     fn token(&self) -> String {
-        self.token.read().map(|t| t.clone()).unwrap_or_default()
+        self.token.read().map_or_default(|t| t.clone())
     }
 
     fn auth(&self, rb: reqwest::RequestBuilder) -> reqwest::RequestBuilder {
