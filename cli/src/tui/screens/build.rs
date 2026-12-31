@@ -1009,8 +1009,7 @@ impl BuildScreen {
                     let voice = self
                         .persona_name
                         .as_deref()
-                        .map(|n| format!("  ·  {n}"))
-                        .unwrap_or_default();
+                        .map_or_default(|n| format!("  ·  {n}"));
                     self.log(
                         format!(
                             "Done — {source_count} sources · {chunk_count} chunks · {node_count} concepts · {edge_count} edges{voice}",

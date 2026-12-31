@@ -467,8 +467,7 @@ impl ChatScreen {
                 let label = self.current_status.as_deref().unwrap_or("Thinking…");
                 let elapsed = self
                     .started
-                    .map(|t| format!("  ({}s)", t.elapsed().as_secs()))
-                    .unwrap_or_default();
+                    .map_or_default(|t| format!("  ({}s)", t.elapsed().as_secs()));
                 lines.push(Line::from(vec![
                     Span::styled(spinner::dots(tick), Theme::accent()),
                     Span::styled(format!(" {label}"), Theme::dim()),
